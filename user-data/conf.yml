@@ -103,6 +103,12 @@ sections:
         icon: favicon
         url: https://higgsfield.ai/
 
+      - title: AI服装图库
+        icon: favicon
+        url: https://ai-costume-gallery.pages.dev/
+      - title: AI姿势画廊
+        icon: favicon
+        url: https://ai-pose-gallery.pages.dev/
 
 
   - name: 🔧 工具
